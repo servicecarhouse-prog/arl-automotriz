@@ -5,13 +5,13 @@
 <script src="ads.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Informe de placa y revisión antes de comprar un auto usado — ARL Automotriz</title>
-<meta name="description" content="Antes de comprar un auto usado en Lima: informe por placa (titular, cuántas veces se vendió, papeletas, orden de captura, SOAT y revisión técnica) y revisión mecánica en nuestro taller de Surco.">
+<meta name="description" content="Antes de comprar un auto usado en Lima: informe por placa (titular, cuántas veces se vendió, gravámenes, robo, choques con seguro, papeletas, captura, SOAT y revisión técnica) y revisión mecánica en nuestro taller de Surco.">
 <link rel="canonical" href="https://arlautomotriz.pe/informe-vehicular.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_PE">
 <meta property="og:site_name" content="ARL Automotriz">
 <meta property="og:title" content="Informe de placa y revisión antes de comprar un auto usado — ARL Automotriz">
-<meta property="og:description" content="Titular, cuántas veces se vendió, papeletas, orden de captura, SOAT y revisión técnica. Y revisión mecánica en nuestro taller de Surco.">
+<meta property="og:description" content="Titular, cuántas veces se vendió, gravámenes, robo, choques, papeletas, captura, SOAT y revisión técnica. Y revisión mecánica en nuestro taller de Surco.">
 <meta property="og:url" content="https://arlautomotriz.pe/informe-vehicular.html">
 <meta property="og:image" content="https://arlautomotriz.pe/slide1.jpg">
 <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
@@ -23,6 +23,8 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"¿Por qué pagar si la consulta de SUNARP es gratis?","acceptedAnswer":{"@type":"Answer","text":"La consulta básica de SUNARP es gratis y puedes hacerla tú. Nosotros hacemos todas las consultas (varias piden código de seguridad), cruzamos los datos, te explicamos qué significa cada hallazgo y, con la Compra segura, revisamos el carro en el taller."}},
 {"@type":"Question","name":"¿Me dice cuántas veces se vendió el carro?","acceptedAnswer":{"@type":"Answer","text":"Sí, en el Informe completo y en la Compra segura. Sale de la boleta informativa vehicular de SUNARP, que lista a los propietarios anteriores."}},
+{"@type":"Question","name":"¿Revisan si tiene gravámenes, si es robado o si chocó?","acceptedAnswer":{"@type":"Answer","text":"Sí, en el Informe completo. La boleta informativa de SUNARP muestra los gravámenes vigentes y las anotaciones, como la de robo. Los accidentes con seguro de los últimos 5 años salen del reporte de la SBS. Un choque que no pasó por el seguro solo se ve revisando el carro."}},
+{"@type":"Question","name":"¿Qué no incluye el informe?","acceptedAnswer":{"@type":"Answer","text":"El precio de cada venta, el permiso de lunas polarizadas, la deuda del bono de gas (GNV) ni las papeletas de ciudades fuera de Lima y carreteras. Tampoco es un certificado oficial."}},
 {"@type":"Question","name":"¿El informe garantiza que el carro está bien?","acceptedAnswer":{"@type":"Answer","text":"No. Muestra lo que dicen las entidades en el momento de la consulta. Los choques y las fallas mecánicas se ven en la revisión del carro, por eso ofrecemos la Compra segura."}},
 {"@type":"Question","name":"¿Qué pasa si una página oficial no responde?","acceptedAnswer":{"@type":"Answer","text":"Te lo indicamos en el informe y repetimos esa consulta cuando la página vuelva, sin costo."}},
 {"@type":"Question","name":"¿Necesito el DNI del dueño?","acceptedAnswer":{"@type":"Answer","text":"No. Solo necesitas la placa del carro."}}
@@ -165,7 +167,7 @@
 <div class="hero">
   <div class="wrap">
     <h1>¿Vas a comprar un auto usado? Revisa su placa antes de pagar</h1>
-    <p class="lead">Te decimos quién figura como dueño, cuántas veces se vendió, si tiene papeletas, orden de captura, SOAT y revisión técnica al día. Y si quieres, nuestros mecánicos revisan el carro en el taller.</p>
+    <p class="lead">Te decimos quién figura como dueño, cuántas veces se vendió, si tiene gravámenes, alerta de robo, choques con seguro, papeletas u orden de captura, y si su SOAT y revisión técnica están al día. Y si quieres, nuestros mecánicos revisan el carro en el taller.</p>
 
     <div class="placa"><small>PERÚ</small><input id="placa" maxlength="9" placeholder="ABC-123" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" aria-label="Placa del vehículo"></div>
     <div class="err" id="err" role="alert"></div>
@@ -179,10 +181,12 @@
     <h2 class="t">Qué revisamos</h2>
     <p class="sub">Consultamos las páginas oficiales por ti y juntamos todo en un solo informe en PDF.</p>
     <div class="grid">
-      <div class="item"><div class="ic"><i class="ti ti-user-check"></i></div><div><h3>Quién figura como dueño</h3><p>El titular registrado en SUNARP, para comprobar que coincide con quien te vende.</p></div></div>
-      <div class="item"><div class="ic"><i class="ti ti-arrows-exchange"></i></div><div><h3>Cuántas veces se vendió</h3><p>Propietarios anteriores según la boleta informativa de SUNARP (Informe completo y Compra segura).</p></div></div>
-      <div class="item"><div class="ic"><i class="ti ti-receipt-2"></i></div><div><h3>Papeletas y deudas</h3><p>Papeletas pendientes y su monto en SAT Lima, SUTRAN y ATU.</p></div></div>
-      <div class="item"><div class="ic"><i class="ti ti-lock"></i></div><div><h3>Orden de captura</h3><p>Si el vehículo tiene una orden de captura registrada en SAT Lima.</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-user-check"></i></div><div><h3>Quién figura como dueño</h3><p>El titular registrado en SUNARP, para comprobar que coincide con quien te vende, y si aparece una alerta de robo.</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-arrows-exchange"></i></div><div><h3>Cuántas veces se vendió</h3><p>Propietarios anteriores según la boleta informativa de SUNARP (Informe completo).</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-gavel"></i></div><div><h3>Gravámenes y anotaciones</h3><p>Si el carro tiene deudas inscritas, como una garantía a favor de un banco o un embargo (boleta de SUNARP).</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-car-crash"></i></div><div><h3>Choques con seguro</h3><p>Accidentes registrados en pólizas SOAT, CAT o seguro vehicular en los últimos 5 años (SBS).</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-receipt-2"></i></div><div><h3>Papeletas y deudas</h3><p>Papeletas pendientes en SAT Lima, SUTRAN y ATU, y deuda del impuesto vehicular.</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-lock"></i></div><div><h3>Captura y depósito</h3><p>Si tiene orden de captura o está internado en un depósito (SAT Lima).</p></div></div>
       <div class="item"><div class="ic"><i class="ti ti-shield-check"></i></div><div><h3>SOAT y revisión técnica</h3><p>Si están vigentes, con qué aseguradora y hasta cuándo (APESEG y MTC).</p></div></div>
       <div class="item"><div class="ic"><i class="ti ti-barcode"></i></div><div><h3>Datos del carro y del fabricante</h3><p>Marca, modelo y año según el VIN, y campañas de seguridad (recalls) del fabricante.</p></div></div>
     </div>
@@ -198,14 +202,15 @@
       <div class="plan">
         <h3>Informe básico</h3>
         <p class="para">Para descartar rápido</p>
-        <div class="precio"><span data-precio="basico">S/ 9.90</span> <small>por placa</small></div>
+        <div class="precio"><span data-precio="basico">S/ 12.90</span> <small>por placa</small></div>
         <ul>
-          <li><i class="ti ti-check"></i>Titular actual (SUNARP)</li>
-          <li><i class="ti ti-check"></i>Papeletas y deudas</li>
-          <li><i class="ti ti-check"></i>Orden de captura</li>
+          <li><i class="ti ti-check"></i>Titular actual y alerta de robo (SUNARP)</li>
+          <li><i class="ti ti-check"></i>Papeletas pendientes en Lima</li>
+          <li><i class="ti ti-check"></i>Orden de captura y depósito (SAT Lima)</li>
           <li><i class="ti ti-check"></i>SOAT y revisión técnica</li>
           <li><i class="ti ti-check"></i>VIN y campañas del fabricante</li>
           <li class="no"><i class="ti ti-minus"></i>Cuántas veces se vendió</li>
+          <li class="no"><i class="ti ti-minus"></i>Gravámenes, impuesto y choques</li>
           <li class="no"><i class="ti ti-minus"></i>Revisión del carro en el taller</li>
         </ul>
         <a class="btn-wa sec" data-plan="basico" href="#placa"><i class="ti ti-brand-whatsapp"></i> Pedir informe básico</a>
@@ -214,11 +219,14 @@
       <div class="plan">
         <h3>Informe completo</h3>
         <p class="para">Para saber su historia</p>
-        <div class="precio"><span data-precio="completo">S/ 19.90</span> <small>por placa</small></div>
+        <div class="precio"><span data-precio="completo">S/ 29.90</span> <small>por placa</small></div>
         <ul>
           <li><i class="ti ti-check"></i>Todo lo del básico</li>
           <li><i class="ti ti-check"></i><span><b>Cuántas veces se vendió</b> y propietarios anteriores</span></li>
-          <li><i class="ti ti-check"></i>Boleta informativa de SUNARP incluida</li>
+          <li><i class="ti ti-check"></i><span><b>Gravámenes vigentes</b> y anotaciones (boleta de SUNARP incluida)</span></li>
+          <li><i class="ti ti-check"></i><span><b>Choques con seguro</b> de los últimos 5 años (SBS)</span></li>
+          <li><i class="ti ti-check"></i>Deuda de impuesto vehicular (SAT Lima)</li>
+          <li><i class="ti ti-check"></i>Papeletas SUTRAN y ATU</li>
           <li><i class="ti ti-check"></i>Explicación de cada hallazgo y qué preguntar al vendedor</li>
           <li class="no"><i class="ti ti-minus"></i>Revisión del carro en el taller</li>
         </ul>
@@ -228,10 +236,10 @@
       <div class="plan dest">
         <span class="cinta">LA MÁS COMPLETA</span>
         <h3>Compra segura</h3>
-        <p class="para">Informe + revisión del carro</p>
+        <p class="para">Informe completo + revisión del carro</p>
         <div class="precio"><span data-precio="compra">S/ 149</span> <small>por vehículo</small></div>
         <ul>
-          <li><i class="ti ti-check"></i>Informe completo de la placa</li>
+          <li><i class="ti ti-check"></i>Informe completo de la placa (S/ 29.90 incluido)</li>
           <li><i class="ti ti-check"></i>Revisión mecánica y electrónica completa en nuestro taller de Surco</li>
           <li><i class="ti ti-check"></i>Escaneo de códigos y prueba de manejo</li>
           <li><i class="ti ti-check"></i>Informe con el estado real del vehículo</li>
@@ -273,7 +281,10 @@
       <div class="h am"><i>!</i><div><b>Revisa que el titular sea quien te vende</b><span>Si no es el mismo, pide un poder vigente antes de pagar.</span></div></div>
       <div class="h ok"><i>✓</i><div><b>SOAT vigente</b><span>Hasta el 14 jun. 2027.</span></div></div>
       <div class="h ok"><i>✓</i><div><b>Revisión técnica vigente</b><span>Hasta el 02 mar. 2027.</span></div></div>
-      <div class="h ok"><i>✓</i><div><b>Sin orden de captura</b><span>Consultado el 22 dic. 2026.</span></div></div>
+      <div class="h ok"><i>✓</i><div><b>Sin orden de captura</b><span>SAT Lima, consultado el 22 dic. 2026.</span></div></div>
+      <div class="h am"><i>!</i><div><b>1 accidente con seguro en los últimos 5 años</b><span>SBS. Revisa pintura, juntas de latonería y airbags antes de decidir.</span></div></div>
+      <div class="h ok"><i>✓</i><div><b>Sin gravámenes ni alerta de robo</b><span>Según la boleta informativa de SUNARP del 22 dic. 2026.</span></div></div>
+      <div class="h ok"><i>✓</i><div><b>Sin deuda de impuesto vehicular ni internamiento en depósito</b><span>SAT Lima.</span></div></div>
       <div class="veredicto"><b>Qué hacer:</b> el carro no está bloqueado, pero hay deuda y muchos dueños. Antes de pagar, pide que se cancelen las papeletas y revisa el carro en el taller.</div>
     </div>
   </div>
@@ -289,6 +300,8 @@
         <a href="https://www.sat.gob.pe/VirtualSAT/modulos/papeletas.aspx" target="_blank" rel="noopener"><i class="ti ti-external-link"></i> SAT Lima · papeletas</a>
         <a href="https://www.apeseg.org.pe/consultas-soat/" target="_blank" rel="noopener"><i class="ti ti-external-link"></i> APESEG · SOAT</a>
         <a href="https://rec.mtc.gob.pe/Citv/ArConsultaCitv" target="_blank" rel="noopener"><i class="ti ti-external-link"></i> MTC · revisión técnica</a>
+        <a href="https://www.sat.gob.pe/VirtualSAT/modulos/Capturas.aspx?tri=C" target="_blank" rel="noopener"><i class="ti ti-external-link"></i> SAT Lima · captura y depósito</a>
+        <a href="https://www.sbs.gob.pe/usuarios/nuestros-servicios/reporte-vehicular" target="_blank" rel="noopener"><i class="ti ti-external-link"></i> SBS · seguros y accidentes</a>
       </div>
     </div>
   </div>
@@ -300,6 +313,8 @@
     <div class="faq">
       <details><summary>¿Por qué pagar si la consulta de SUNARP es gratis?</summary><p>La consulta básica de SUNARP es gratis y puedes hacerla tú. Nosotros hacemos todas las consultas (varias piden código de seguridad), cruzamos los datos, te explicamos qué significa cada hallazgo y, con la Compra segura, revisamos el carro en el taller.</p></details>
       <details><summary>¿Me dice cuántas veces se vendió el carro?</summary><p>Sí, en el Informe completo y en la Compra segura. Sale de la boleta informativa vehicular de SUNARP, que lista a los propietarios anteriores.</p></details>
+      <details><summary>¿Revisan si tiene gravámenes, si es robado o si chocó?</summary><p>Sí, en el Informe completo. La boleta informativa de SUNARP muestra los gravámenes vigentes y las anotaciones, como la de robo; la alerta de robo también aparece en la consulta vehicular. Los accidentes con seguro de los últimos 5 años salen del reporte de la SBS. Un choque que no pasó por el seguro solo se ve revisando el carro.</p></details>
+      <details><summary>¿Qué NO incluye el informe?</summary><p>El precio de cada venta, el permiso de lunas polarizadas, la deuda del bono de gas (GNV) ni las papeletas de otras ciudades fuera de Lima y carreteras. Tampoco es un certificado oficial: son datos de las entidades al momento de la consulta.</p></details>
       <details><summary>¿El informe garantiza que el carro está bien?</summary><p>No. Muestra lo que dicen las entidades en el momento de la consulta. Los choques y las fallas mecánicas se ven revisando el carro, por eso ofrecemos la Compra segura. Tampoco reemplaza una asesoría legal para la transferencia.</p></details>
       <details><summary>¿Qué pasa si una página oficial no responde?</summary><p>Te lo indicamos en el informe y repetimos esa consulta cuando la página vuelva, sin costo.</p></details>
       <details><summary>¿Necesito el DNI del dueño?</summary><p>No. Solo necesitas la placa del carro.</p></details>
@@ -332,15 +347,15 @@
   /* ====== Lo que se cambia aquí: precios, entrega y Yape ====== */
   var CFG = {
     whatsapp: '51997470074',
-    precios: { basico: 9.90, completo: 19.90, compra: 149 },
+    precios: { basico: 12.90, completo: 29.90, compra: 149 },
     entrega: 'el mismo día hábil, en horario de atención',
     yapeNumero: '',   // ej. '999 999 999'. Vacío = los datos de pago se envían por WhatsApp.
     yapeTitular: ''
   };
 
   var PLANES = {
-    basico:   'el *Informe básico* (titular, papeletas, orden de captura, SOAT y revisión técnica)',
-    completo: 'el *Informe completo* (básico + cuántas veces se vendió)',
+    basico:   'el *Informe básico* (titular y robo, papeletas, captura y depósito, SOAT y revisión técnica)',
+    completo: 'el *Informe completo* (básico + dueños anteriores, gravámenes, choques, impuesto vehicular y más papeletas)',
     compra:   'la *Compra segura* (informe completo + revisión del carro en el taller)'
   };
 
