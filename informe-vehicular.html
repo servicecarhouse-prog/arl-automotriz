@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<script src="ads.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Informe de placa y revisión antes de comprar un auto usado — ARL Automotriz</title>
+<meta name="description" content="Antes de comprar un auto usado en Lima: informe por placa (titular, cuántas veces se vendió, papeletas, orden de captura, SOAT y revisión técnica) y revisión mecánica en nuestro taller de Surco.">
+<link rel="canonical" href="https://arlautomotriz.pe/informe-vehicular.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="ARL Automotriz">
+<meta property="og:title" content="Informe de placa y revisión antes de comprar un auto usado — ARL Automotriz">
+<meta property="og:description" content="Titular, cuántas veces se vendió, papeletas, orden de captura, SOAT y revisión técnica. Y revisión mecánica en nuestro taller de Surco.">
+<meta property="og:url" content="https://arlautomotriz.pe/informe-vehicular.html">
+<meta property="og:image" content="https://arlautomotriz.pe/slide1.jpg">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.11.0/dist/tabler-icons.min.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Por qué pagar si la consulta de SUNARP es gratis?","acceptedAnswer":{"@type":"Answer","text":"La consulta básica de SUNARP es gratis y puedes hacerla tú. Nosotros hacemos todas las consultas (varias piden código de seguridad), cruzamos los datos, te explicamos qué significa cada hallazgo y, con la Compra segura, revisamos el carro en el taller."}},
+{"@type":"Question","name":"¿Me dice cuántas veces se vendió el carro?","acceptedAnswer":{"@type":"Answer","text":"Sí, en el Informe completo y en la Compra segura. Sale de la boleta informativa vehicular de SUNARP, que lista a los propietarios anteriores."}},
+{"@type":"Question","name":"¿El informe garantiza que el carro está bien?","acceptedAnswer":{"@type":"Answer","text":"No. Muestra lo que dicen las entidades en el momento de la consulta. Los choques y las fallas mecánicas se ven en la revisión del carro, por eso ofrecemos la Compra segura."}},
+{"@type":"Question","name":"¿Qué pasa si una página oficial no responde?","acceptedAnswer":{"@type":"Answer","text":"Te lo indicamos en el informe y repetimos esa consulta cuando la página vuelva, sin costo."}},
+{"@type":"Question","name":"¿Necesito el DNI del dueño?","acceptedAnswer":{"@type":"Answer","text":"No. Solo necesitas la placa del carro."}}
+]}
+</script>
+<style>
+  :root { --navy:#0a1a3a; --navy-2:#0f254f; --blue:#1f6fff; --ink:#16181d; --muted:#6b7280; --line:#e6e7ea; --bg:#fff; --surface:#f6f7f8; --wa:#25D366; --ok:#1f8a4c; --warn:#b7791f; --bad:#c0392b; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.6; }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  section { padding: 54px 0; }
+  h2.t { font-size: 27px; font-weight: 700; text-align: center; letter-spacing: -.01em; }
+  p.sub { color: var(--muted); text-align: center; max-width: 640px; margin: 8px auto 0; }
+
+  header { position: sticky; top: 0; background: rgba(10,26,58,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(255,255,255,0.08); z-index: 50; }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+  .nav .logo { height: 40px; width: auto; }
+  .back { color: rgba(255,255,255,0.85); font-size: 14px; display: inline-flex; align-items: center; gap: 6px; }
+  .back:hover { color: #fff; }
+
+  /* Portada con el campo de placa */
+  .hero { background: linear-gradient(160deg, var(--navy), var(--navy-2)); color: #fff; padding: 58px 0 54px; text-align: center; }
+  .hero h1 { font-size: 36px; line-height: 1.2; font-weight: 800; max-width: 760px; margin: 0 auto; letter-spacing: -.015em; }
+  .hero p.lead { color: rgba(255,255,255,0.82); margin: 14px auto 0; max-width: 640px; font-size: 17px; }
+  .placa { display: inline-flex; flex-direction: column; align-items: center; margin-top: 30px; background: #f4f2ec; color: #14181b; border: 4px solid #14181b; border-radius: 14px; padding: 4px 26px 8px; box-shadow: 0 0 0 3px #f4f2ec, 0 14px 34px rgba(0,0,0,.35); }
+  .placa small { font-size: 11px; letter-spacing: .4em; font-weight: 700; color: #b3261e; line-height: 1.5; }
+  .placa input { border: 0; background: transparent; width: 280px; max-width: 70vw; text-align: center; font: 800 46px/1.1 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #14181b; outline: none; }
+  .placa input::placeholder { color: #b9b6ab; }
+  .hero .opt { margin: 18px auto 0; max-width: 460px; }
+  .hero .opt input { width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.08); color: #fff; font-size: 15px; }
+  .hero .opt input::placeholder { color: rgba(255,255,255,.55); }
+  .hero .nota { margin-top: 14px; font-size: 13px; color: rgba(255,255,255,.65); }
+  .err { color: #ffb4a8; font-size: 14px; min-height: 22px; margin-top: 10px; font-weight: 600; }
+
+  /* Qué revisamos */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 30px; }
+  .item { border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; display: flex; gap: 14px; align-items: flex-start; }
+  .item .ic { width: 46px; height: 46px; border-radius: 12px; background: var(--surface); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .item .ic i { font-size: 24px; color: var(--blue); }
+  .item h3 { font-size: 16px; font-weight: 650; margin-bottom: 3px; }
+  .item p { font-size: 14px; color: var(--muted); }
+  .aviso-fuentes { text-align: center; color: var(--muted); font-size: 14px; margin-top: 18px; }
+
+  /* Planes */
+  .planes { background: var(--surface); }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; margin-top: 32px; align-items: stretch; }
+  .plan { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 26px 22px; display: flex; flex-direction: column; position: relative; }
+  .plan.dest { border: 2px solid var(--blue); box-shadow: 0 16px 40px rgba(31,111,255,.14); }
+  .plan .cinta { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: var(--blue); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .04em; padding: 4px 14px; border-radius: 20px; white-space: nowrap; }
+  .plan h3 { font-size: 19px; font-weight: 700; }
+  .plan .para { color: var(--muted); font-size: 14px; margin-top: 2px; }
+  .plan .precio { font-size: 38px; font-weight: 800; margin: 14px 0 4px; letter-spacing: -.02em; }
+  .plan .precio small { font-size: 14px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+  .plan ul { list-style: none; display: grid; gap: 9px; margin: 14px 0 22px; font-size: 14.5px; flex: 1; }
+  .plan li { display: flex; gap: 9px; color: #333; }
+  .plan li i { color: var(--ok); margin-top: 4px; flex-shrink: 0; }
+  .plan li.no { color: #9aa0a8; } .plan li.no i { color: #c3c7cd; }
+  .btn-wa { display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--wa); color: #fff; padding: 13px 18px; border-radius: 11px; font-size: 15px; font-weight: 700; border: 0; cursor: pointer; width: 100%; font-family: inherit; }
+  .btn-wa.sec { background: var(--navy); }
+  .pagos { text-align: center; color: var(--muted); font-size: 14px; margin-top: 22px; }
+  .yape { display: none; max-width: 520px; margin: 16px auto 0; align-items: center; gap: 14px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
+  .yape.on { display: flex; }
+  .yape b.y { width: 46px; height: 46px; border-radius: 12px; background: #6b2c91; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+
+  /* Pasos */
+  .pasos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 32px; counter-reset: p; }
+  .paso { padding: 0 6px; }
+  .paso b { display: inline-flex; width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: #fff; align-items: center; justify-content: center; font-size: 16px; margin-bottom: 10px; }
+  .paso h3 { font-size: 16px; font-weight: 650; margin-bottom: 3px; }
+  .paso p { font-size: 14px; color: var(--muted); }
+
+  /* Ejemplo de informe */
+  .ejemplo-w { background: var(--surface); }
+  .informe { max-width: 640px; margin: 30px auto 0; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 24px 22px; position: relative; box-shadow: 0 14px 36px rgba(10,26,58,.08); }
+  .informe .sello { position: absolute; top: 14px; right: -8px; background: #fff3cd; border: 1px solid #f0d78a; color: #7a5a00; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 6px; transform: rotate(3deg); }
+  .informe .cab { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .informe .pl { background: #f4f2ec; border: 3px solid #14181b; border-radius: 9px; padding: 1px 14px 3px; text-align: center; }
+  .informe .pl small { display: block; font-size: 8px; letter-spacing: .3em; font-weight: 700; color: #b3261e; line-height: 1.4; }
+  .informe .pl b { font-size: 24px; letter-spacing: .1em; }
+  .informe .cab h4 { font-size: 17px; } .informe .cab span { color: var(--muted); font-size: 13px; }
+  .h { display: grid; grid-template-columns: 26px 1fr; gap: 10px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); border-left-width: 4px; margin-top: 8px; font-size: 14px; }
+  .h i { font-style: normal; font-weight: 800; text-align: center; }
+  .h b { display: block; } .h span { color: var(--muted); font-size: 13px; }
+  .h.ok { border-left-color: var(--ok); } .h.ok i { color: var(--ok); }
+  .h.am { border-left-color: var(--warn); } .h.am i { color: var(--warn); }
+  .h.ma { border-left-color: var(--bad); background: #fdf3f1; } .h.ma i { color: var(--bad); }
+  .informe .veredicto { margin-top: 16px; padding: 12px 14px; background: var(--surface); border-radius: 10px; font-size: 14px; }
+
+  /* Gratis */
+  .gratis { border: 1px solid var(--line); border-radius: 18px; padding: 26px 24px; max-width: 760px; margin: 0 auto; background: #fff; }
+  .gratis h2 { font-size: 21px; margin-bottom: 6px; }
+  .gratis p { color: #444; font-size: 15px; }
+  .gratis .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .gratis .links a { border: 1px solid var(--line); border-radius: 9px; padding: 8px 13px; font-size: 14px; display: inline-flex; gap: 7px; align-items: center; }
+  .gratis .links a:hover { border-color: var(--blue); color: var(--blue); }
+
+  /* Preguntas */
+  .faq { max-width: 760px; margin: 28px auto 0; }
+  .faq details { border-bottom: 1px solid var(--line); padding: 16px 4px; }
+  .faq summary { cursor: pointer; font-weight: 650; font-size: 16px; list-style: none; display: flex; justify-content: space-between; gap: 14px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font-size: 22px; line-height: 1; color: var(--blue); }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { color: #444; margin-top: 10px; font-size: 15px; }
+
+  .cta-final { background: var(--navy); color: #fff; text-align: center; padding: 46px 0; }
+  .cta-final h2 { font-size: 24px; }
+  .cta-final p { color: rgba(255,255,255,.75); margin: 6px 0 20px; }
+  .cta-final .btn-wa { display: inline-flex; width: auto; padding: 13px 26px; }
+
+  footer { background: #071228; color: rgba(255,255,255,0.7); padding: 28px 0; text-align: center; font-size: 13px; }
+  .float-wa { position: fixed; bottom: 22px; right: 22px; width: 58px; height: 58px; border-radius: 50%; background: var(--wa); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 0 6px 20px rgba(0,0,0,0.25); z-index: 60; }
+  .mbar { display: none; }
+  @media (max-width: 760px) {
+    .hero h1 { font-size: 28px; } .hero { padding: 42px 0 40px; }
+    .placa input { font-size: 36px; width: 240px; }
+    h2.t { font-size: 23px; } section { padding: 40px 0; }
+    body { padding-bottom: 74px; }
+    .float-wa { display: none; }
+    .informe .sello { right: 6px; top: -12px; }
+    .mbar { display: grid; grid-template-columns: 1fr 1.35fr; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 70; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(255,255,255,0.97); backdrop-filter: blur(10px); border-top: 1px solid #e6e7ea; box-shadow: 0 -8px 24px rgba(10,26,58,0.10); }
+    .mbar a { display: flex; align-items: center; justify-content: center; gap: 8px; height: 50px; border-radius: 12px; font-size: 16px; font-weight: 700; color: #fff; }
+    .mbar a i { font-size: 20px; }
+    .mbar .m-call { background: #0a1a3a; } .mbar .m-wa { background: #25D366; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html"><img class="logo" src="logo-web.png" alt="ARL Automotriz"></a>
+    <a class="back" href="index.html"><i class="ti ti-arrow-left"></i> Volver al inicio</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>¿Vas a comprar un auto usado? Revisa su placa antes de pagar</h1>
+    <p class="lead">Te decimos quién figura como dueño, cuántas veces se vendió, si tiene papeletas, orden de captura, SOAT y revisión técnica al día. Y si quieres, nuestros mecánicos revisan el carro en el taller.</p>
+
+    <div class="placa"><small>PERÚ</small><input id="placa" maxlength="9" placeholder="ABC-123" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" aria-label="Placa del vehículo"></div>
+    <div class="err" id="err" role="alert"></div>
+    <div class="opt"><input id="nota" maxlength="140" placeholder="Link del anuncio o comentario (opcional)" autocomplete="off"></div>
+    <p class="nota">Solo necesitas la placa. No pedimos el DNI del dueño.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 class="t">Qué revisamos</h2>
+    <p class="sub">Consultamos las páginas oficiales por ti y juntamos todo en un solo informe en PDF.</p>
+    <div class="grid">
+      <div class="item"><div class="ic"><i class="ti ti-user-check"></i></div><div><h3>Quién figura como dueño</h3><p>El titular registrado en SUNARP, para comprobar que coincide con quien te vende.</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-arrows-exchange"></i></div><div><h3>Cuántas veces se vendió</h3><p>Propietarios anteriores según la boleta informativa de SUNARP (Informe completo y Compra segura).</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-receipt-2"></i></div><div><h3>Papeletas y deudas</h3><p>Papeletas pendientes y su monto en SAT Lima, SUTRAN y ATU.</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-lock"></i></div><div><h3>Orden de captura</h3><p>Si el vehículo tiene una orden de captura registrada en SAT Lima.</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-shield-check"></i></div><div><h3>SOAT y revisión técnica</h3><p>Si están vigentes, con qué aseguradora y hasta cuándo (APESEG y MTC).</p></div></div>
+      <div class="item"><div class="ic"><i class="ti ti-barcode"></i></div><div><h3>Datos del carro y del fabricante</h3><p>Marca, modelo y año según el VIN, y campañas de seguridad (recalls) del fabricante.</p></div></div>
+    </div>
+    <p class="aviso-fuentes">Cada informe indica la fecha de cada consulta y avisa si alguna página oficial no respondió.</p>
+  </div>
+</section>
+
+<section class="planes" id="planes">
+  <div class="wrap">
+    <h2 class="t">Elige cómo quieres revisarlo</h2>
+    <p class="sub">Escribe la placa arriba y pide tu informe por WhatsApp. El mensaje sale ya escrito.</p>
+    <div class="cards">
+      <div class="plan">
+        <h3>Informe básico</h3>
+        <p class="para">Para descartar rápido</p>
+        <div class="precio"><span data-precio="basico">S/ 9.90</span> <small>por placa</small></div>
+        <ul>
+          <li><i class="ti ti-check"></i>Titular actual (SUNARP)</li>
+          <li><i class="ti ti-check"></i>Papeletas y deudas</li>
+          <li><i class="ti ti-check"></i>Orden de captura</li>
+          <li><i class="ti ti-check"></i>SOAT y revisión técnica</li>
+          <li><i class="ti ti-check"></i>VIN y campañas del fabricante</li>
+          <li class="no"><i class="ti ti-minus"></i>Cuántas veces se vendió</li>
+          <li class="no"><i class="ti ti-minus"></i>Revisión del carro en el taller</li>
+        </ul>
+        <a class="btn-wa sec" data-plan="basico" href="#placa"><i class="ti ti-brand-whatsapp"></i> Pedir informe básico</a>
+      </div>
+
+      <div class="plan">
+        <h3>Informe completo</h3>
+        <p class="para">Para saber su historia</p>
+        <div class="precio"><span data-precio="completo">S/ 19.90</span> <small>por placa</small></div>
+        <ul>
+          <li><i class="ti ti-check"></i>Todo lo del básico</li>
+          <li><i class="ti ti-check"></i><span><b>Cuántas veces se vendió</b> y propietarios anteriores</span></li>
+          <li><i class="ti ti-check"></i>Boleta informativa de SUNARP incluida</li>
+          <li><i class="ti ti-check"></i>Explicación de cada hallazgo y qué preguntar al vendedor</li>
+          <li class="no"><i class="ti ti-minus"></i>Revisión del carro en el taller</li>
+        </ul>
+        <a class="btn-wa sec" data-plan="completo" href="#placa"><i class="ti ti-brand-whatsapp"></i> Pedir informe completo</a>
+      </div>
+
+      <div class="plan dest">
+        <span class="cinta">LA MÁS COMPLETA</span>
+        <h3>Compra segura</h3>
+        <p class="para">Informe + revisión del carro</p>
+        <div class="precio"><span data-precio="compra">S/ 149</span> <small>por vehículo</small></div>
+        <ul>
+          <li><i class="ti ti-check"></i>Informe completo de la placa</li>
+          <li><i class="ti ti-check"></i>Revisión mecánica y electrónica completa en nuestro taller de Surco</li>
+          <li><i class="ti ti-check"></i>Escaneo de códigos y prueba de manejo</li>
+          <li><i class="ti ti-check"></i>Informe con el estado real del vehículo</li>
+          <li><i class="ti ti-check"></i>Recomendación final: comprar, negociar el precio o no comprar</li>
+        </ul>
+        <a class="btn-wa" data-plan="compra" href="#placa"><i class="ti ti-brand-whatsapp"></i> Pedir Compra segura</a>
+      </div>
+    </div>
+
+    <p class="pagos"><i class="ti ti-credit-card"></i> Pagas con Yape, Plin o transferencia. Entrega del informe en PDF por WhatsApp <span id="entrega">el mismo día hábil, en horario de atención</span>.</p>
+    <div class="yape" id="yape"><b class="y">Y</b><div>Yapea al número <b id="yape-num"></b> a nombre de <b id="yape-tit"></b>, y envíanos la captura por WhatsApp.</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="t">Así funciona</h2>
+    <div class="pasos">
+      <div class="paso"><b>1</b><h3>Escribe la placa</h3><p>En el recuadro de arriba. Si tienes el link del anuncio, agrégalo.</p></div>
+      <div class="paso"><b>2</b><h3>Pídelo por WhatsApp</h3><p>Se abre el chat con tu pedido ya escrito. Solo envíalo.</p></div>
+      <div class="paso"><b>3</b><h3>Pagas</h3><p>Te confirmamos el monto y los datos de pago. Con tu pago empezamos.</p></div>
+      <div class="paso"><b>4</b><h3>Recibes tu informe</h3><p>En PDF por WhatsApp. En la Compra segura, además coordinamos el día para revisar el carro.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ejemplo-w">
+  <div class="wrap">
+    <h2 class="t">Así se ve un informe</h2>
+    <p class="sub">Cada punto sale con su color: rojo es un problema, ámbar es algo por revisar y verde está en orden.</p>
+    <div class="informe">
+      <span class="sello">EJEMPLO · datos inventados</span>
+      <div class="cab">
+        <div class="pl"><small>PERÚ</small><b>ABC-123</b></div>
+        <div><h4>Toyota Yaris 2017</h4><span>Gris · informe del 22 dic. 2026</span></div>
+      </div>
+      <div class="h ma"><i>✕</i><div><b>2 papeletas pendientes</b><span>SAT Lima · deuda total S/ 214.00. Se transfieren con el carro: negocia que las pague el vendedor.</span></div></div>
+      <div class="h am"><i>!</i><div><b>4 propietarios: se vendió 3 veces</b><span>Son muchas transferencias; pregunta por qué cambió tanto de manos.</span></div></div>
+      <div class="h am"><i>!</i><div><b>Revisa que el titular sea quien te vende</b><span>Si no es el mismo, pide un poder vigente antes de pagar.</span></div></div>
+      <div class="h ok"><i>✓</i><div><b>SOAT vigente</b><span>Hasta el 14 jun. 2027.</span></div></div>
+      <div class="h ok"><i>✓</i><div><b>Revisión técnica vigente</b><span>Hasta el 02 mar. 2027.</span></div></div>
+      <div class="h ok"><i>✓</i><div><b>Sin orden de captura</b><span>Consultado el 22 dic. 2026.</span></div></div>
+      <div class="veredicto"><b>Qué hacer:</b> el carro no está bloqueado, pero hay deuda y muchos dueños. Antes de pagar, pide que se cancelen las papeletas y revisa el carro en el taller.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="gratis">
+      <h2>¿Prefieres hacerlo tú? Es gratis</h2>
+      <p>La consulta básica de SUNARP y las demás páginas oficiales son gratuitas, y puedes usarlas cuando quieras. Lo que hacemos nosotros es consultarlas todas por ti (varias piden código de seguridad), cruzar los datos, explicarte qué significan y, si quieres, revisar el carro.</p>
+      <div class="links">
+        <a href="https://consultavehicular.sunarp.gob.pe/consulta-vehicular/inicio" target="_blank" rel="noopener"><i class="ti ti-external-link"></i> SUNARP · titular</a>
+        <a href="https://www.sat.gob.pe/VirtualSAT/modulos/papeletas.aspx" target="_blank" rel="noopener"><i class="ti ti-external-link"></i> SAT Lima · papeletas</a>
+        <a href="https://www.apeseg.org.pe/consultas-soat/" target="_blank" rel="noopener"><i class="ti ti-external-link"></i> APESEG · SOAT</a>
+        <a href="https://rec.mtc.gob.pe/Citv/ArConsultaCitv" target="_blank" rel="noopener"><i class="ti ti-external-link"></i> MTC · revisión técnica</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2 class="t">Preguntas frecuentes</h2>
+    <div class="faq">
+      <details><summary>¿Por qué pagar si la consulta de SUNARP es gratis?</summary><p>La consulta básica de SUNARP es gratis y puedes hacerla tú. Nosotros hacemos todas las consultas (varias piden código de seguridad), cruzamos los datos, te explicamos qué significa cada hallazgo y, con la Compra segura, revisamos el carro en el taller.</p></details>
+      <details><summary>¿Me dice cuántas veces se vendió el carro?</summary><p>Sí, en el Informe completo y en la Compra segura. Sale de la boleta informativa vehicular de SUNARP, que lista a los propietarios anteriores.</p></details>
+      <details><summary>¿El informe garantiza que el carro está bien?</summary><p>No. Muestra lo que dicen las entidades en el momento de la consulta. Los choques y las fallas mecánicas se ven revisando el carro, por eso ofrecemos la Compra segura. Tampoco reemplaza una asesoría legal para la transferencia.</p></details>
+      <details><summary>¿Qué pasa si una página oficial no responde?</summary><p>Te lo indicamos en el informe y repetimos esa consulta cuando la página vuelva, sin costo.</p></details>
+      <details><summary>¿Necesito el DNI del dueño?</summary><p>No. Solo necesitas la placa del carro.</p></details>
+      <details><summary>¿Qué hacen con mis datos?</summary><p>Usamos tu número de WhatsApp y la placa solo para enviarte el informe. No pedimos el DNI del dueño ni compartimos tu consulta con terceros.</p></details>
+      <details><summary>¿Dónde se hace la revisión del carro?</summary><p>En nuestro taller: Jr. Doña Delmira 280, Santiago de Surco. El vendedor lleva el carro o coordinamos el día y la hora por WhatsApp.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="cta-final">
+  <div class="wrap">
+    <h2>Antes de pagar, revisa</h2>
+    <p>Pregúntanos por WhatsApp y te ayudamos a elegir el informe que necesitas.</p>
+    <a class="btn-wa" href="https://wa.me/51997470074?text=Hola%20ARL%20Automotriz%2C%20quiero%20revisar%20un%20auto%20usado%20antes%20de%20comprarlo" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i> Escribir por WhatsApp</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">© 2026 ARL Automotriz · Jr Doña Delmira 280, Lima, Perú · 997 470 074</div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/51997470074?text=Hola%20ARL%20Automotriz%2C%20quiero%20revisar%20un%20auto%20usado%20antes%20de%20comprarlo" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ti ti-brand-whatsapp"></i></a>
+<div class="mbar">
+  <a class="m-call" href="tel:+51997470074"><i class="ti ti-phone"></i> Llamar</a>
+  <a class="m-wa" href="https://wa.me/51997470074?text=Hola%20ARL%20Automotriz%2C%20quiero%20revisar%20un%20auto%20usado%20antes%20de%20comprarlo" target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i> WhatsApp</a>
+</div>
+
+<script>
+(function () {
+  /* ====== Lo que se cambia aquí: precios, entrega y Yape ====== */
+  var CFG = {
+    whatsapp: '51997470074',
+    precios: { basico: 9.90, completo: 19.90, compra: 149 },
+    entrega: 'el mismo día hábil, en horario de atención',
+    yapeNumero: '',   // ej. '999 999 999'. Vacío = los datos de pago se envían por WhatsApp.
+    yapeTitular: ''
+  };
+
+  var PLANES = {
+    basico:   'el *Informe básico* (titular, papeletas, orden de captura, SOAT y revisión técnica)',
+    completo: 'el *Informe completo* (básico + cuántas veces se vendió)',
+    compra:   'la *Compra segura* (informe completo + revisión del carro en el taller)'
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var input = $('placa'), nota = $('nota'), err = $('err');
+  var limpia = function (s) { return String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, ''); };
+  var bonita = function (p) { return p.length === 6 ? p.slice(0, 3) + '-' + p.slice(3) : p; };
+  var soles = function (n) { return 'S/ ' + (n % 1 ? n.toFixed(2) : n); };
+
+  document.querySelectorAll('[data-precio]').forEach(function (e) { e.textContent = soles(CFG.precios[e.getAttribute('data-precio')]); });
+  $('entrega').textContent = CFG.entrega;
+  if (CFG.yapeNumero) { $('yape').classList.add('on'); $('yape-num').textContent = CFG.yapeNumero; $('yape-tit').textContent = CFG.yapeTitular; }
+
+  var botones = document.querySelectorAll('[data-plan]');
+
+  function valida() { var p = limpia(input.value); return p.length >= 5 && p.length <= 7 ? p : ''; }
+
+  function enlace(plan, placa) {
+    var texto = 'Hola ARL Automotriz, quiero ' + PLANES[plan] + ' de la placa ' + bonita(placa) + '.' + (nota.value.trim() ? ' Comentario: ' + nota.value.trim() : '');
+    return 'https://wa.me/' + CFG.whatsapp + '?text=' + encodeURIComponent(texto);
+  }
+
+  // Los enlaces solo apuntan a WhatsApp cuando la placa es válida (así no se cuentan clics vacíos).
+  function actualizar() {
+    var p = valida();
+    botones.forEach(function (b) {
+      if (p) { b.setAttribute('href', enlace(b.getAttribute('data-plan'), p)); b.setAttribute('target', '_blank'); b.setAttribute('rel', 'noopener'); }
+      else { b.setAttribute('href', '#placa'); b.removeAttribute('target'); }
+    });
+    if (p) err.textContent = '';
+  }
+
+  input.addEventListener('input', function () {
+    input.value = input.value.toUpperCase().replace(/[^A-Z0-9\-]/g, '');
+    actualizar();
+  });
+  input.addEventListener('blur', function () { input.value = bonita(limpia(input.value)); });
+  nota.addEventListener('input', actualizar);
+
+  botones.forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      if (valida()) return;
+      e.preventDefault();
+      err.textContent = 'Escribe primero la placa del carro (por ejemplo ABC-123).';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      input.focus({ preventScroll: true });
+    });
+  });
+
+  var q = new URLSearchParams(location.search).get('placa');
+  if (q) { input.value = bonita(limpia(q)); }
+  actualizar();
+})();
+</script>
+</body>
+</html>
